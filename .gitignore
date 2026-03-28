@@ -1,0 +1,4 @@
+.DS_Store
+
+# Datasense (~17 GB): se sube aparte (LFS u otro). Quitar esta línea cuando lo añadas.
+final-project/datasense/
